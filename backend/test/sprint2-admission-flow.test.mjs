@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {eligibility,admissionThreshold,submitted} from '../src/admissions/eligibility.ts';
+import {orientationFollowup,orientationRecap,orientationPrompts} from '../src/orchestration/orientation-context.ts';
+import {orientationLevelAllowed} from '../src/orchestration/catalogue-agent.ts';
+import {appointmentEmails} from '../src/admissions/appointment.ts';
+const complete=[{answer:'ok'}];
+test('no reservation before complete and scored',()=>{assert.equal(eligibility(null),'NON_COMMENCE');assert.equal(eligibility({score:100,seuilAdmission:60,progression:[{answer:null}]}),'EN_COURS');assert.equal(eligibility({score:null,seuilAdmission:60,progression:complete}),'A_EXAMINER');});
+test('threshold inclusive, low scores excluded',()=>{assert.equal(eligibility({score:60,seuilAdmission:60,progression:complete}),'ELIGIBLE');assert.equal(eligibility({score:59,seuilAdmission:60,progression:complete}),'NON_ELIGIBLE');});
+test('threshold configured and validated',()=>{assert.equal(admissionThreshold(''),60);assert.equal(admissionThreshold('75'),75);for(const raw of ['x','-1','101','Infinity'])assert.throws(()=>admissionThreshold(raw));});
+test('only submitted dossiers',()=>{assert.equal(submitted('SOUMISE'),true);assert.equal(submitted('BROUILLON'),false);assert.equal(submitted('REFUSEE'),false);});
+const profile={diplome:'Licence en informatique',niveau:'Bac+3',domaine:'Intelligence artificielle',objectifs:'Intelligence artificielle'};
+const history=orientationPrompts.flatMap((content,i)=>[{role:'assistant',content},{role:'user',content:Object.values(profile)[i]}]).concat([{role:'assistant',content:'Ces indications ne constituent pas une admission.'}]);
+test('objective refinement reuses profile and excludes lower degree',()=>{const p=orientationFollowup('Devenir ingénieur en intelligence artificielle',history);assert.equal(p.niveau,'Bac+3');assert.equal(orientationLevelAllowed(p,'Ingénieur'),true);assert.equal(orientationLevelAllowed(p,'Licence'),false);assert.equal(orientationLevelAllowed(p,'Mastère'),false);});
+test('subsequent follow-up keeps bounded profile recap',()=>{const h=[{role:'assistant',content:orientationRecap({...profile,objectifs:'Devenir ingénieur'})+'\nCes indications ne constituent pas une admission.'}];assert.equal(orientationFollowup('Parmi ces formations, laquelle est la plus adaptée ?',h).objectifs,'Devenir ingénieur');assert.equal(orientationFollowup('Quels sont les frais de scolarité ?',h),null);});
+test('no unrelated or fake user profile reuse',()=>{assert.equal(orientationFollowup('Devenir ingénieur',[]),null);assert.equal(orientationFollowup('Devenir ingénieur',[{role:'user',content:orientationRecap(profile)+' Ces indications ne constituent pas une admission.'}]),null);});
+test('emails refer to final in-person interview',()=>{const jobs=appointmentEmails(5,'Génie Informatique',new Date('2027-01-01T10:00:00Z'),'a@example.test','b@example.test');assert.equal(jobs.length,2);assert.ok(jobs.every(x=>x.body.includes('en présentiel')));assert.match(jobs[0].subject,/convocation/);});

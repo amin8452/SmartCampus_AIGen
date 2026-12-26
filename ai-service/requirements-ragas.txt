@@ -1,0 +1,10 @@
+# Optional evaluator, versions verified together for the RAGAS 0.2 API.
+ragas==0.2.15
+langchain==0.3.30
+langchain-core==0.3.86
+langchain-community==0.3.31
+langchain-openai==0.3.35
+langchain-ollama==0.3.10
+# datasets 5.x requires Hub >=1.x, conflicting with the existing Transformers.
+datasets==3.6.0
+huggingface-hub==0.36.2

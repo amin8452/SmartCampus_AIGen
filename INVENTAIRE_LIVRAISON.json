@@ -1,0 +1,1747 @@
+[
+  {
+    "path": ".gitattributes",
+    "sha256": "350443c7c23a7cd6cef2af00951b2130410d46736ffc04365468e791c2a9682d",
+    "lot": "Mariem"
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "2ebc02178d6a3bd24c457b02310894777a6a89627e3f01ce51a34abccd8b6066",
+    "lot": "Mariem"
+  },
+  {
+    "path": "Conception.md",
+    "sha256": "27ab36f8067d4550b6d143ed30f7183ea72d9ec77b0916d51b7963af357b8df2",
+    "lot": "Mariem"
+  },
+  {
+    "path": "GUIDE_API_NESTJS.md",
+    "sha256": "eefd4168bf8b5a1a6e5dc366eff9551cd25f41f97504a2b546d51e30de329cb0",
+    "lot": "Mariem"
+  },
+  {
+    "path": "LIVRAISON_SPRINT2.md",
+    "sha256": "78301625f9d9fceba4d04db9df287443509833a819653ee8c8b0c7293d817583",
+    "lot": "Mariem"
+  },
+  {
+    "path": "REVISION_HADIL_MARIEM.md",
+    "sha256": "6277a9268e13aca62a1862f78bcc43fdce4e5f4794ad9d934cf56cf6d19deab4",
+    "lot": "Mariem"
+  },
+  {
+    "path": "REVISION_MANIFEST.json",
+    "sha256": "d66ccb1e4ed4dcb522de7d2237c39c3288b7ff927163175b5825d7a5577a7381",
+    "lot": "Mariem"
+  },
+  {
+    "path": "Readme.md",
+    "sha256": "050fed2581a6338261544f2cac994fc27d9f40228f2e54f533ca108758eb6413",
+    "lot": "Mariem"
+  },
+  {
+    "path": "SmartCampusBenchmark/README.md",
+    "sha256": "bf71391fa87ec63060cbf7be1ef96113aeec9bbf372b9cacd14f5b6c373e20a7",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/data/SA32_question_bank_180.csv",
+    "sha256": "36b7343c25d23387757db7383c83155677b2355b08792c848fbdbb3f3ac3f864",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/data/SA32_question_validation_template.csv",
+    "sha256": "b7eb2c5c82dfeae53d3caa9b87685d01e6da2247b59d8f759a969eba6df9f80a",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/figures/fig_intent_heatmap.png",
+    "sha256": "60f0aa5891ab867b60bc490924f6484dae233c9b7e090b21e4a1ba203cb31748",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/figures/fig_quality_vs_latency.png",
+    "sha256": "f8dfd9f708154bbcc579fc058af19da6776976275b1e676cacff7ddf72623eac",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA31_extended_ranking.csv",
+    "sha256": "6292fef8cdc7943beb88e919210cddd981492aef428b9b24d143c8aa95de073b",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA31_model_selection_ranking.csv",
+    "sha256": "e00f7911f411c338f7966f2019f1a342731aad5d1b52d379d42f240a817a1192",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA31_weight_sensitivity.csv",
+    "sha256": "9c00f5e4e026628d0ded70cd3741eaf4fe8d9565e3e39ada81ab57b72b252548",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA33_SA34_human_review_blinded.csv",
+    "sha256": "44f5e3758f82c11221923028463a03880340321cef0b172e25b5fd66c5cb6fbe",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA33_bootstrap_ci.csv",
+    "sha256": "18210ec0cc3dce3288c31e0cdc601e75a53119f4a627ee80dfc5a442e8331637",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA33_comparison_summary.csv",
+    "sha256": "bca5033ec8db1c04667ae1627e7044dd8a366534585908c2ea4fc02cbbe9e3cb",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA33_evaluation_details.csv",
+    "sha256": "0ed4f93ad7363c1823e7a3bfc2cd79b6aab5834aaa1d5c793d1e0dbdef6f523a",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA33_extra_metrics.csv",
+    "sha256": "ac6e79301f4ae97bca39e3416195094afaa7322071a051deff0802059fee4b9f",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA33_latency_by_language.csv",
+    "sha256": "5dd81f3ec42a9a4f1e36eeebed0e789be19babb9b84c5dcacc6cf16571489b6c",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA33_model_execution_status.csv",
+    "sha256": "8c6b8c9837758b537ec569b7db9d35ca79f36553fcec06ce89e3e83c5d78912a",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA33_pairwise_mcnemar.csv",
+    "sha256": "1b9d38aaf3ece29efb16a7a8a7f2aeb0ae120fab5a657fa8b2b2b825e68d91b1",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA33_raw_model_responses.csv",
+    "sha256": "c9722f4f1c665bc1cae896b13a51a4fe016d0ad1f8176b39c0461080f6ac5502",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA34_dialect_error_analysis.csv",
+    "sha256": "51ff029a3f0a34866a262de082e6d74672db8e117312ce1aa037cbb198708c61",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA34_fallback_recovery_results.csv",
+    "sha256": "dc2968df1164e5e9b89ccabdec0acc89565d025e474e4dd934da14b8bfac1243",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA34_fallback_trigger_quality.csv",
+    "sha256": "d13f5ed68db834e1eb0b7432f361be5cbc12ee8b42c1bd1eaa98d59e64ee6200",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/results/SA34_semantic_similarity.csv",
+    "sha256": "573e4ee536af3cc4f4ef9af406ff4fd24d3c59abde5ba6c1be065d196a8e7212",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/run_manifest.json",
+    "sha256": "85f37f595168c4e22ad1bd51af0740241f671456c1db4ba19221400eee09c3e2",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark/smartcampus_benchmark.ipynb",
+    "sha256": "5311eb353325af68c4ea36a2d07efb8f5b8e499d6dfd7b1538ddad07ab64ab0c",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark_v2/SA32_question_bank_180.csv",
+    "sha256": "0c3e3392a6dbbbbe9c491f88ee2982f4d7c484add96b8fe3e74349750d06633c",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark_v2/SA32_question_validation_template.csv",
+    "sha256": "1b6af946cfaa82fc3f957e67995d09a4f47d8ef89ecc2858826b4494fa8301b7",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark_v2/SA33_SA34_blind_codes_key.csv",
+    "sha256": "a138ad8c2a760fed95a5a215d35a84f393a9d4d3cd26319a28bd14729b803277",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark_v2/SA33_SA34_human_review_blinded.csv",
+    "sha256": "1cd337b60d3bb061269c234a0542dcd16b9ac99480a6970063176de9a37e3d1e",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark_v2/SA33_model_execution_status_checkpoint.csv",
+    "sha256": "e4822db2e88567cf4c7032b4018f63a94935df5453fc8f7d50075aeb1d9a1b39",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark_v2/SA33_raw_model_responses_checkpoint.csv",
+    "sha256": "58959964f04ddd0dedd6f931f7be0dfc5ce2f398e639994e1fd28919de50b506",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark_v2/SA33_reference_text_metrics.csv",
+    "sha256": "de0671c4a63f6470cc99e807b545ed05e66fd657ae34776444d6a496f72b328a",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark_v2/SA33_reference_text_metrics_by_language.csv",
+    "sha256": "6471af92936ec66df63e43b40ec0ca21b55181003b7453c7696f7be2f9abb6fb",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark_v2/SA34_dialect_error_analysis.csv",
+    "sha256": "1f9622de8fe4b11c8204ba24170d926d010f1f2ae5a3ee0441118fd662b4993c",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark_v2/fig_intent_heatmap.png",
+    "sha256": "0cce3652223c9d3aa07a63a870015daea3dfac8b9e2f205c78eda24ab81b5177",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "SmartCampusBenchmark_v2/fig_quality_vs_latency.png",
+    "sha256": "eea7e6732f702882a7335ba97cd4a458c6daf52ef40c6e52a0126b77b1c07f9d",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "VALIDATION_REVISION.md",
+    "sha256": "4599f8dab1d4a1861e5951d187bd83a0c49cb60170ff98814b990a42bfbc6b10",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/.dockerignore",
+    "sha256": "015f4327a3ad3ed8fc2ddd72faab3f97214be994f3fa3bf40d87f1c9604d52bd",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/Dockerfile",
+    "sha256": "74da673055d3d6bbfe50b5a43343640670fc2d6d86b3623315c66cfbd5681dde",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/api/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/api/agent_router.py",
+    "sha256": "6e39346334e77327b801e262f4aa4331d448d7626398ddcf149df91b6845d800",
+    "lot": "Hadil"
+  },
+  {
+    "path": "ai-service/app/api/routes.py",
+    "sha256": "12f7a508f0c40615d6b775f23049217191a83ca6afeaa0b9774ebaf355cc79f0",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/config/chunking_config.py",
+    "sha256": "268a4049f67bde6e845d1c5ad8502376b69bcf7ddb254947d4c7adc3050148cc",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/config/embedding_config.py",
+    "sha256": "4a368a515d0fc912696a1e93c36538299bcc429065e0f4df812b5d06b5cc7b65",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/core/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/core/config.py",
+    "sha256": "937b40560a79b3f82d7c03ff7efe9753301b1afc5508fe0874cf1c98304a80dc",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/database/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/database/connection.py",
+    "sha256": "5a5d29ed43e6dd3c2ad2a98b7e1437b911af946e19637b9109eab10a90fae6ba",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/database/vector_store.py",
+    "sha256": "f0ada5bba4d5effdd0e5a769440fdebbbdcdeae4a56e8ca41ac49ab4cd61920a",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/main.py",
+    "sha256": "3ed84353a3f37f16fa6bf567ac514efbfa3bc4c23b284ad3ebc339e77d4b669e",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/prompts/__init__.py",
+    "sha256": "b50df3caa5516878e2a6965e6175134b38f0a15500422fbffb8b599d62876cd8",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/prompts/answer_generation_v1.txt",
+    "sha256": "dbcfe422e9107644839fda3ccff8a39a9d8b3880abe8d533efa0178e7ac9f835",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/app/prompts/baseline_rag.txt",
+    "sha256": "df282b8389e747446ca95c23c8871f273fd53beee557b185fc27772085369338",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/app/prompts/baseline_router.txt",
+    "sha256": "d60d4ef184aea3d16e92176f7f9cd585d16a8f16e62b2f5396c04cd32c70a59c",
+    "lot": "Hadil"
+  },
+  {
+    "path": "ai-service/app/prompts/rag_v2.txt",
+    "sha256": "04ba950a8ca6fdfdbb8971d400eea7bdfcd1dcc100435d5604e03ab6657ed358",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/app/prompts/router_v2.txt",
+    "sha256": "af26d9be247b58fa7dc46afe43df44e8e6117d54c792af7289031dd8aa9e7afb",
+    "lot": "Hadil"
+  },
+  {
+    "path": "ai-service/app/schemas/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/schemas/chat.py",
+    "sha256": "ce15bef813d8fbba94fad623e2e6248ff9701e2611a0f629b563b7c5b5034ab7",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/scripts/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/scripts/check_encoding.py",
+    "sha256": "4cfed86c6e7089f1ab66307b8d9ce8d6212e4d001c54a21c5f11ca3d57537bec",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/scripts/evaluate_rag.py",
+    "sha256": "08cceffab3f2a653dd488ab21d4278153395b22b873a4964939fff43505568db",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/app/scripts/evaluate_system_prompts.py",
+    "sha256": "f8be364e52e8b6e80efd2eb4047b11cbe4abe776b0f584cef637ef991da23984",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/app/scripts/index_catalogue.py",
+    "sha256": "d0040aaed8a4b1caa5d80ada382af68d4384f63834db26e1cdaf5be12904e64f",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/scripts/inspect_cell_spacing.py",
+    "sha256": "0303fc95322455e0057d59294cb8eaad0a3ea252fb1e3b958f9243512ef9c903",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/scripts/inspect_chunks.py",
+    "sha256": "d29483a63ba48421020829d8b6bcb467b16492f96f9a19f8639e427a574e7624",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/scripts/inspect_extraction.py",
+    "sha256": "9f5c6b63f4b485b9a01cb8d7cdf3c7d834ae22aa88eee603d56f8412cbe64f9c",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/scripts/inspect_pdf_tables.py",
+    "sha256": "21239d57afe0adfb81a24cd5fa6bf9304bbf4108f541bbddfb1cc4f846f2c2c5",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/scripts/persist_test_embeddings.py",
+    "sha256": "17aff3913912b02c460d4490d1606d1604521b468b8f02f1ae77753c529f73ba",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/scripts/test_catalogue_sync.py",
+    "sha256": "d1f3b7e1feffb64e49f071dc5f49c63073525424192dca426ef0ddbff2b69934",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/scripts/test_chunking.py",
+    "sha256": "4ea29f97e83d386f1e01436f931701c636fb9e3c52062e9e1d05689eff5bdd5b",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/scripts/test_embeddings.py",
+    "sha256": "574a5bdd3c1ae13edef0225855fe74feefd7696014c88884280c2109426d3239",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/scripts/validate_chunk_completeness.py",
+    "sha256": "80fa6e72c99b55faa36914b4c7beb61503ca5157418c7db4b8a6f42f6da20591",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/services/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/services/admission_mail.py",
+    "sha256": "24fb68fc87b82b626c0114f16230973a45d05f3f1fac33a8fb6214f3295a5585",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/app/services/answer_generation.py",
+    "sha256": "05425dd4064874ba6572e177207a61735376ab2f0e9d1a8044a84f0624593c55",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/app/services/catalogue_indexer.py",
+    "sha256": "7fa06090d306da3b483c29db0f1d933f43ad75e653ebff42566718ec7587969c",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/services/catalogue_rag.py",
+    "sha256": "9dd7885d38740707aa280987dda6e99f2e0d8c0b280b54e109060993f1dd2214",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/app/services/document_chunking.py",
+    "sha256": "e219fbb14b1bf10c6b7c1d2f863c525604b577f4d5865dc8a038c4cf6ef8788a",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/services/document_extraction.py",
+    "sha256": "63f1249123ef0104ec4c27fe0cdffe0b743795a6ca136f1bfabd364ed7039a5c",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/services/document_worker.py",
+    "sha256": "5cede38835314d9e855928e5ec4fee541da76571b5470c9b31afa427a91c756d",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/services/embedding_service.py",
+    "sha256": "7718cb6f946073b67edbdf6dc0b21461a712a3bb4d1dc6ed3d6651da6b1e3eb4",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/app/services/guardrails.py",
+    "sha256": "e26de5c1f3c00abaa0d00353aeef5d958a460ef1f01d2e9379c582b3e2426f21",
+    "lot": "Hadil"
+  },
+  {
+    "path": "ai-service/app/services/llm_service.py",
+    "sha256": "f307ed934f3cda5d2c8263f62bf20b412ca069ed0aef8ea8310448b7a9ccd6e5",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/app/services/rag_service.py",
+    "sha256": "574b09ac99dcf7b699c167c581cc3bcac0d5101cce4480e092c34e8a124b0ab3",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/app/services/relevance.py",
+    "sha256": "b84d1a7e73dbef50709e47d683caa1fee7372f6265d02a22a2e081e7c0e43827",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/app/services/retrieval_focus.py",
+    "sha256": "16e270512b85fb02380f9b2bdfdc4554d0ff1126409b907d0854de5acc2accfb",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/requirements.txt",
+    "sha256": "9e93a6ca366dea150dc47930083f266a2cea54c29b0da97e52a62c6ae5bc952f",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/test.py",
+    "sha256": "7d1d0a17f7d49ad79e8f6e03d0dcb19ee2e0a793048b792dff6f705b4af4e119",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/tests/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/tests/fixtures/prompt_eval_v2.json",
+    "sha256": "316b9b9d3a77a8260205a0ddfc329ac9727a8807f7bc03d587f2fe2565204d56",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/tests/rag_questions.json",
+    "sha256": "5230f65ec81a129710a33b4288177a2c15f3fadeae06b29fafd430907758ed79",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/tests/rag_questions_70.json",
+    "sha256": "47f3043c246d347c5a48408fdc021a47a76f7230171514dd2c43b6364b16230a",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/tests/test_admission_mail.py",
+    "sha256": "7098c00ef3081dfb1ea02fd38b39133f70ce621c9a02d5467060a4a69d282f46",
+    "lot": "Mariem"
+  },
+  {
+    "path": "ai-service/tests/test_agent_decision.py",
+    "sha256": "abf323b7d3ee25f85a97e7f12b4822044b23f0ff2101bab0bbf87655f512ed50",
+    "lot": "Hadil"
+  },
+  {
+    "path": "ai-service/tests/test_catalogue_indexing.py",
+    "sha256": "8adb2481ee87b98e0fda496fe347ed59aa8c6c3d17b712a6ba65907cb177f33b",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/tests/test_database_connection.py",
+    "sha256": "951a1369c7a7af51a551cdff85e43303459bcdd3486305da3f3c504e1b7cfd4d",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/tests/test_database_first.py",
+    "sha256": "0ea20065cfd16297fe01a878fb25703daef4a7580f8085e6187072e064bfdb07",
+    "lot": "Hadil"
+  },
+  {
+    "path": "ai-service/tests/test_document_sync_atomic.py",
+    "sha256": "41832cff89d66494cbf33d692b95fc030ec45a668f473c9a886ae55d0c7ee82f",
+    "lot": "Omar"
+  },
+  {
+    "path": "ai-service/tests/test_guardrails.py",
+    "sha256": "968f4fb78eab33b09a5b61d27902742f506af8ceebde4efb89b4087f03793338",
+    "lot": "Hadil"
+  },
+  {
+    "path": "ai-service/tests/test_rag.py",
+    "sha256": "0c2087f8719c17ef99e53891b681a51ce60ec2c6839175dfc85c335efc1f1867",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/tests/test_rag_focus.py",
+    "sha256": "64e9d349c5ccbd1cf35eaa69dbfa9220a8dbb6774ed7442807e0b3da10acb862",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/tests/test_relevance.py",
+    "sha256": "9243f4eee68d503a43b9fe9180b0643fad9e03468dc413aa9a2a3be407862d3a",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "ai-service/tests/test_sprint2_final.py",
+    "sha256": "470fb85ee8b9453eec627a2d460b337596e3690940cf0f1a3765604efb3c80ec",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "backend/.dockerignore",
+    "sha256": "8f2326a6213f961d3e4d2f14d77b8f3436bc4aa297a64b292033ec23a69704f0",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/.env.example",
+    "sha256": "df73fa134cdf762577d7f4c00e998313af1b0ba4b69289564d44e34dc7eca45b",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/.gitattributes",
+    "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/.gitignore",
+    "sha256": "2c1b6e6872f22cf80724681156f783f7dc9686472d3ba7e4dfd277d510470358",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/.oxlintrc.json",
+    "sha256": "92720f97aa024f019bc61058826ed5428c7d09dda98868d56487e873e3e8e21c",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/.prettierrc",
+    "sha256": "e51419e8206a0a5493e85ef1f4dea080982dc9187992bb253220a93d0784f6b2",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/AGENTS.md",
+    "sha256": "9746a3807234f25d6e01ee618d06dd33d55959cc9d249ca0b33727c788c51c89",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/API_CATALOGUE_TESTS.md",
+    "sha256": "f097d65de4726b415961530a3ff81421cba1b8e9972fd3fd3f7e4c52dd20b39d",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/Dockerfile",
+    "sha256": "f0d163fd8d0d6b0ab551d8978a21e80f2609d31b8c9c037bcdf1d0755407f24f",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/README.md",
+    "sha256": "42c1f607cb0ebe5221551590310aecccd161569d451a9ff653b2e8f7e033b6c3",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/jest.config.ts",
+    "sha256": "d146f6718fd77192a047f1d63708d1b000068f426e771409cfdf0de41d126860",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/nest-cli.json",
+    "sha256": "bcb15e3049ff5d131762d2bfe3a6f917c3c64c83ac772467a4073975cd423b5b",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/package-lock.json",
+    "sha256": "6a02588254e081094251d2fb899e044d10105f39e5fb29bd9845b391a10ef070",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/package.json",
+    "sha256": "db32ce7ca5f56c553a345396a338fab1b0ca37505f663d51a53644db8f8ab835",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/demo_accounts.mjs",
+    "sha256": "dd0f3c18369c2cafd356a8382b4c9dd735fcc020d7d882fe0542e1d99df40252",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261118212508_init_database/migration.sql",
+    "sha256": "8319b47b7bbc26796dc038f363be715fd395ccb7f078c42787f099bcd0afed6f",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261122132003_add_visitor_session_message_count/migration.sql",
+    "sha256": "0edfe8f62e9e5c7f031df3027504ccfa7409484379cd5b7a1282a8c8b9d09002",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261129144956_add_formation_to_documents/migration.sql",
+    "sha256": "aad7e33a6bf4d34b8b18df619d29d098611e974e121fd26b66e99153bf3a0e2f",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261205080000_enable_pgvector/migration.sql",
+    "sha256": "dd603e92b92581cd6b711d4fb9c8f2a9e7bddc556626ab4bd4749729a1e127fc",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261205082224_add_pgvector_and_document_publication/migration.sql",
+    "sha256": "e3f88bc4018a255ecaf26496c6d643e0e0832c214b4dbe01f562d6864e40fff0",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261205092700_correct_pgvector_document_schema/migration.sql",
+    "sha256": "7366e2aa5864bb74c446e2bf7c6f0f35f7df278c742f6b90d9c5965a3f24abfe",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261207000155_allow_general_documents/migration.sql",
+    "sha256": "8aca3c360a9e14d2abb1e5b2f63533597a4c258194cb31f0b93c048f6d5d150b",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261210120000_add_message_sources/migration.sql",
+    "sha256": "f7be1394b1a60fc028e00b50e4bcf1cf5c2d860b1a88181b014c3877c3493744",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261211110000_admissions_sprint2/migration.sql",
+    "sha256": "f7128d5a18fd60b1c2c19bffdb1aa773dc85d028adf9f70ec71a770f123e3fe9",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261211220000_sprint2_profiles/migration.sql",
+    "sha256": "d737e76f2b876f045c9f5a6a2cf11ee7e552517fa53d510fe60d4bdf847a2080",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261214120000_admissions_email_outbox/migration.sql",
+    "sha256": "345a02a90e744a8794a9f853a3802a21cc8d5ef5e5b7f9240832ed4295a1715d",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261216140000_test_before_appointment/migration.sql",
+    "sha256": "a54f741565d647ed715e9d38520b61f514fb94ad2f3c5e3f7f27b45e3a376c44",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/20261216160000_interview_qcm/migration.sql",
+    "sha256": "3a1152fb8fe19965db88a0b266d91c690b2f22f535500a3b33edddd5bd864242",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/migrations/migration_lock.toml",
+    "sha256": "99836963713b4f5b269ad49af0ed3d7b0b2e336115c2f92dc9ac683d139d0900",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/schema.prisma",
+    "sha256": "10fc14ec28eac4c0ae1ac4e69296af6dad7da44a38cd220cc24fe6bf7aa88b92",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma/seed.ts",
+    "sha256": "843a8e6effe6c621156978f44268c8b09126757c54827e7392a6f16a671872dc",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/prisma.config.ts",
+    "sha256": "79100f32b3c1eeb5ffa02eea4ce7c116516a344d2df5eac4efbfbfd3df4dcf99",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/admissions/academic.ts",
+    "sha256": "c3b17eae78beb9696a302b809b36addb9375085878c975e143476196fe63e761",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/admissions/admissions.controller.ts",
+    "sha256": "5b463b54efa25a5c3d90cdafff7daba9d9271f3a55b9ad40617ea12d3d0491c5",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/admissions/admissions.module.ts",
+    "sha256": "e13e7b6b6a903801ba3ec1444a6ff8901ee75ab3dacb01aeca54cb47f66ae7d4",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/admissions/appointment.ts",
+    "sha256": "e6bd1958448934357d88340b1816678935773f01ec64904893c6f1f367327741",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/admissions/eligibility.ts",
+    "sha256": "2ec76fc7048eef70f67149e0abd0587cfc8b1e38c4fcb456d727daab4f997dd6",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/admissions/equivalence.ts",
+    "sha256": "c8dca1bc78086f7c94c36ee14a85ab0326aa161c5dcde1655983cc43dcdf42de",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/admissions/interview-bank.ts",
+    "sha256": "ab7d395fa0eafcfbb0f64bff00fd232a42f39bb7bf845640f763d35198a1cd1a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/admissions/qcm-bank.ts",
+    "sha256": "de7b0dd556b4e37760a84f16cde6f7149e1aac2ea7c6e1f8effcb9276a3b346b",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/ai/ai.module.ts",
+    "sha256": "53d2647709950a39cf5648ee4ca8fe261d056cca1963c92a42de350f364f8abf",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/ai/ai.service.ts",
+    "sha256": "74fb28fb9728e803cf09dd1b43253891629797ef4b148638dd42e99039bac537",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/app.controller.spec.ts",
+    "sha256": "57e66c0fb9c1d9d78244e0691f0f4d4f089ec00c6d74b7783f2a8eff56316763",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/app.controller.ts",
+    "sha256": "cc06427171ef8cee9c468bfbcbf5c570fe07b7974e10228fcb295d9976579b25",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/app.module.ts",
+    "sha256": "181318f8271e63922f0d0d765f5f503b8e9f544e107c830a58d17fb62b860de8",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/app.service.ts",
+    "sha256": "c2ec2f8454c6fe6e43cf980fc603e080aed4559a613101f3666fb23e44624b01",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/auth-user.interface.ts",
+    "sha256": "b736fe3ec5b1e7874bf4833cd95ba496d2990d8bc9f6db5b5d8f30d368f9df12",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/auth.controller.spec.ts",
+    "sha256": "93ca3db814a6ad35afd5f6e760603c61d8243507226dfdc63f24074f9c7fd93d",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/auth.controller.ts",
+    "sha256": "ef76895c230f97e7e762e02dc3ee9a59fc67187c9d019c33cb5c9296ec094d22",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/auth.module.ts",
+    "sha256": "936c1b36690826bd325d84b6f0d77a66f16bf638ee3c3ed9f5f1c890a20a2530",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/auth.service.spec.ts",
+    "sha256": "c79bd251ac3291107f40f3a16468be6021f3102e431a22e40b5752f3364ae80b",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/auth.service.ts",
+    "sha256": "1b3d62076ab2b8ee4be607feedf2911c1b33e14b98ed1febd8e2726b3e005158",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/decorators/current-user.decorator.ts",
+    "sha256": "2c32e4e355913e0d9d66ec5b78bc4df652af86b4cf4dcec44f6da40ed6db3e2a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/decorators/roles.decorator.ts",
+    "sha256": "1b24e478b5a111a860d79316ad60898de6f3fb782d8aa6a3a83bd70dae338bea",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/dto/login.dto.ts",
+    "sha256": "61c93be16247f5b817c679b8fd5b1b503f08c1ce62a42c958609e08c1d6835a3",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/dto/register-candidat.dto.ts",
+    "sha256": "54b355fd6e0074b0fc7027d3e862e9e699cc41f8e0efa3be87a5cfa6bb48d037",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/dto/register-responsable.dto.ts",
+    "sha256": "86b32e3abd167ab73e5884537f06feb6a97a0bb2247096aa13484a27ab60810e",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/guards/jwt-auth.guard.ts",
+    "sha256": "2d79a159a92e3e03458c64b83d74bb7980323b011fe0343b3466b647b3fd1cf8",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/guards/roles.guard.ts",
+    "sha256": "7bcc3282dc9258e8bdaea9af94a748f41ffc9df447255cd65b0e19d8dba00efc",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/auth/strategies/jwt.strategy.ts",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/catalogue/catalogue.controller.ts",
+    "sha256": "5ea323162f276a7d7fe5897fabea23a230497e209d2a2d7291e46f381e097d85",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/catalogue/catalogue.module.ts",
+    "sha256": "f0628a2759e198b93975cfad2fe9f715705ec452c97cce88dd1a481001b08613",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/catalogue/catalogue.service.spec.ts",
+    "sha256": "12a882e4810e4dc66b78d34776ac2682e7c24f16cd33d2e4129f0f2e5464c760",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/catalogue/catalogue.service.ts",
+    "sha256": "220343842b3880ec3be2a64e5b688cefbd21cb54f703f06e41fe838e6bf570c2",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/catalogue/dto/catalogue.dto.ts",
+    "sha256": "2f48c306ae9b7e9337c87a879446c1ad0641606cfb95e8bbb043427441d4c5c2",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/conversations/conversations.controller.ts",
+    "sha256": "a2580c33a567694f38ac3582c9c61ff4962c6e7b24efe5794045ff4200291f77",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/conversations/conversations.module.ts",
+    "sha256": "cbca8d17d4536069be42f0f71cd494331d5fec6750b91fba815ab90e4804dff8",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/conversations/conversations.service.ts",
+    "sha256": "0c0b18335e7bcddd5933af993ae8e6b332aaadd42debf9c1f55fa1d1181f5309",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/conversations/dto/send-message.dto.ts",
+    "sha256": "42333e81156dd5e653ee9ff73187c99e9684750f766bdda772b50c39f59a37be",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/conversations/onversations.controller.ts",
+    "sha256": "f22cfc0ba8df7ea36bb68ddf0d4bf84c4d4ef072925fc87027cf5ea16c76fce6",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/documents/document-upload.config.ts",
+    "sha256": "947f43ae08a3446063aa8d9456bbe1c15858d1d6e39cfd0d687d8f9dfaa1f999",
+    "lot": "Omar"
+  },
+  {
+    "path": "backend/src/documents/documents.controller.ts",
+    "sha256": "3990b744a92a5e9ff2ed38e18d1b936e3d3644ec8c60d786977a47acfbbee9e3",
+    "lot": "Omar"
+  },
+  {
+    "path": "backend/src/documents/documents.module.ts",
+    "sha256": "28bfdfb3bf6a7706392ac7368032e060a04eaa2f292477bec7127e1fe84e698b",
+    "lot": "Omar"
+  },
+  {
+    "path": "backend/src/documents/documents.service.ts",
+    "sha256": "a6908366bf3304b4ba2e288e8d6537f0c818b3092e2ce30d29e4d73dd3aa997d",
+    "lot": "Omar"
+  },
+  {
+    "path": "backend/src/documents/dto/create-document.dto.ts",
+    "sha256": "3c7b7ef1750c0c2dce643a211539f17d56eaa253eed8a62d58a49fe6a1e5ac35",
+    "lot": "Omar"
+  },
+  {
+    "path": "backend/src/documents/dto/data-create-documents.dto.ts",
+    "sha256": "bb37d185afdec8682e704009f3bd78b7dc6ec7988ea9d7e8bfe28724f11b6974",
+    "lot": "Omar"
+  },
+  {
+    "path": "backend/src/documents/dto/update-document.dto.ts",
+    "sha256": "342e78b6db710b322c20dacd03b55e086fbb615114b906247c58dbe1edd3c38d",
+    "lot": "Omar"
+  },
+  {
+    "path": "backend/src/documents/upload-name.ts",
+    "sha256": "8da0ffc8205ce86e327f0831ad04b23405544f332828f94376385fcc89af893e",
+    "lot": "Omar"
+  },
+  {
+    "path": "backend/src/main.ts",
+    "sha256": "62e7539a5a72a7c82af0e5b28f56eead54ef412b77c4f2674366c6c847cc1e7c",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/orchestration/agent-loop.ts",
+    "sha256": "4b88a5c28e4aff6bd7a0377d08d664676b819543d988d0557ca8dca2e95805f2",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/orchestration/catalogue-agent.ts",
+    "sha256": "42c5a48d3bdb4df48c3995d5c029f7a6b9c70afe9aa4a1b41ecb74b0740f69d2",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/orchestration/guardrails.ts",
+    "sha256": "cee3b3105885c619e589fb7c4e4e65252adc5df2d708c1679f5b92eb605a61ad",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/orchestration/orchestration.controller.ts",
+    "sha256": "2fc14979b5844358466fea84bbaf422f13b0de00e701dd28d86525479c0405c8",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/orchestration/orchestration.module.ts",
+    "sha256": "4b08bf5a28a23c9e0075d9a5af06349ed37f03da8e465793e18ecc8751197fe5",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/orchestration/orchestration.service.ts",
+    "sha256": "013337826cc8011ac07c8ab108c8bdbc77957125df1aa343dd1a0d3b2f8858d3",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/orchestration/orientation-context.ts",
+    "sha256": "01c4a57663f8564234d4d7d994d3d38b3e247d41c85e62d0380d35b94a751b64",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/orchestration/relevance.ts",
+    "sha256": "66df148f501a9fecaade2d2e08b9ebd4ba4622ef5ff0396f15392bb725a09aae",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/prisma/prisma.module.ts",
+    "sha256": "0c3f36c7e28b03cc334fc2079b4c0ecc34bccaaf9cb5623f5302038449dfdb8e",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/prisma/prisma.service.ts",
+    "sha256": "697e076ce2fae0d8b1d71eed7e77fa6660431fd1109da57bdcc874cc8326757d",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/src/visitor/decorators/current-visitor.decorator.ts",
+    "sha256": "6321e94b6193a37f3be32682e12465064928019e57f59d52aa643f46abf8b910",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/visitor/dto/create-message.dto.ts",
+    "sha256": "05555c0312bce10b624a4f1c7c8671a026a3bd8a453c74d5eea0aad339e47681",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/visitor/guards/visitor-auth.guard.ts",
+    "sha256": "e97fd712780880d5dbbe3a5eb30682029801d32490d6d80132ca3f44e1668000",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/visitor/visitor-user.interface.ts",
+    "sha256": "2cdfaeaf891e65f829f0dafd0caa4b856dc965783e41e2198439d91614b49b4d",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/visitor/visitor.controller.ts",
+    "sha256": "c0664ba2ac593ff97fc73bf6816713e7241531df7ec4f253d71e2e003ab60956",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/visitor/visitor.module.ts",
+    "sha256": "108413f497e66782d9ffc2cc4aa13ea15790278ebab72882164a7c36f0564a82",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/src/visitor/visitor.service.ts",
+    "sha256": "0beaccede362d10d7eb4b24b54bb5cb37c902cf8ba085029502233fec8d29795",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/storage/documents/.gitkeep",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/test/app.e2e-spec.ts",
+    "sha256": "c875e581ca1c51e3c2c99108c599d6f015c6ab9320aed9a23eb7bbcd3f5c8969",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/test/jest-e2e.json",
+    "sha256": "8263868744540f44fb89e142ba721cd92f64918b6b97b115f1f672dba5a1d2bc",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/test/sprint2-academic.test.mjs",
+    "sha256": "1ca8971dec3e533446c08f64f728909ad2638dcf462d31a3ca59ca95f2e901d8",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/test/sprint2-admission-flow.test.mjs",
+    "sha256": "b0bdf1d5031b0e365212a1556a309b9b70f45078b311e5d76e3d841966166538",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/test/sprint2-agent-loop.test.mjs",
+    "sha256": "b0112b4fdf359a039ad007a5aaba04b44d246c0891f22a700bb678d4d129a43a",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/test/sprint2-appointment-bank.test.mjs",
+    "sha256": "fc0e959f18eb37e622babff07163420946416871d1ee6b408ef50257aa7213de",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/test/sprint2-catalogue-pure.test.mjs",
+    "sha256": "d5b75e539c0abcbd9adaa255c5cfa03f35c808343f5ae2cdf6cef9c27c85cf05",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/test/sprint2-database-first.test.mjs",
+    "sha256": "5f3f5d1bc8e0339f59cd13fc42976fc61b2704238a1987baaee97f67c423e4d9",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/test/sprint2-equivalence.test.mjs",
+    "sha256": "cf1c8e41d29d94d4ed4439d9f08406fae7ade69c0ba81976ad08060da5c56613",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/test/sprint2-final.test.mjs",
+    "sha256": "d7b0dac0f029edf1f5f7d7d09ac4f048ab4b68655f08a8f8082954bb08b59117",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/test/sprint2-guardrails.test.mjs",
+    "sha256": "aed45e1116a5fcd760be33ad75c0cdd4c3760347d60356c5667107e9702b1c8b",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/test/sprint2-hadil.test.mjs",
+    "sha256": "b775f4da15d8a4802e8a383be03107c520acadb59d9139a5ca25868f62e8bf29",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/test/sprint2-mariem.test.mjs",
+    "sha256": "b6242a98157d4e40895b5ec035bdca8812f237b910af3258b2ebb3e074bbfdaa",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/test/sprint2-qcm.test.mjs",
+    "sha256": "41fd299b6278e5631b581fc7e01402c73cd671349fe8d964f8557fc8cfae227a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/test/sprint2-relevance.test.mjs",
+    "sha256": "645d0bc517aa5ad2e6cbaa793130976b58cca2a44e13669611823e7b19f2a01a",
+    "lot": "Hadil"
+  },
+  {
+    "path": "backend/test-complet-api.ps1",
+    "sha256": "29fd6e056ac9f881bfbc5f828339730126ae797b172c2e63962c06b4454f032d",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/tsconfig.build.json",
+    "sha256": "4d3e73204cf9fbad4e5396f70aab7aa88cb1e93f0ab307123c3265b9c74e1504",
+    "lot": "Mariem"
+  },
+  {
+    "path": "backend/tsconfig.json",
+    "sha256": "10a203b5fd4d44f15c95a9ff41b0492936ec2f9d0fcbe7606a3feb6290edba49",
+    "lot": "Mariem"
+  },
+  {
+    "path": "conception_BD.md",
+    "sha256": "e3d8cbcc6dcc9cf0928692154cbb38ed939093fca2f8e85912efa624a77238e1",
+    "lot": "Mariem"
+  },
+  {
+    "path": "docs/guides/ARCHITECTURE_AGENTIQUE_SA60_SA64.md",
+    "sha256": "4f5258a35973b620fb4b3d6b69c732faeffbc9ffb5ea83f30546bf76f6f6aa32",
+    "lot": "Hadil"
+  },
+  {
+    "path": "docs/guides/AUDIT_INTEGRATION_GUARDRAILS.md",
+    "sha256": "990e2a07cc2e07bc84cad21462b9cd5cc0343cff98f858e9065953f55cdf0211",
+    "lot": "Hadil"
+  },
+  {
+    "path": "docs/guides/CORRECTION_PERTINENCE_RAG.md",
+    "sha256": "d7b1808f1559515d23fd3d4a427720e1b6116691511b6c126a3cfc022715a440",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "docs/guides/RAG_SA-51.md",
+    "sha256": "c80e7710e91f7d27c600b9bb5325c48c6eb592914056ca5d309d929c1361e9f6",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "docs/guides/RECETTE_FINAL_OMAR_AHLEM.md",
+    "sha256": "839f5cf0ebf32836d16c4b2892dc389a6569485c433d99ca68dd9f80f9d616ea",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "docs/guides/RECETTE_MARIEM_SMTP_ENTRETIEN.md",
+    "sha256": "9632b428ff80f9c6977469da683c3c6026aa7409db063bcc8d941058afe02cf8",
+    "lot": "Mariem"
+  },
+  {
+    "path": "docs/guides/RECETTE_SPRINT2_AHLEM.md",
+    "sha256": "240e783bcb4b219b194e84c5420434ab7154fe2c17c6b983716ef583659f3cfe",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "docs/guides/RECETTE_SPRINT2_HADIL.md",
+    "sha256": "ecc8abfa87eaef729f12f18ae5676ca73a718cbe6f7b35d55b849a1596467a58",
+    "lot": "Hadil"
+  },
+  {
+    "path": "docs/guides/RECETTE_SPRINT2_MARIEM.md",
+    "sha256": "3618fffcf78f60cc134e774fcc0a9fd9590aebf246c30efdb63f7bd634588714",
+    "lot": "Mariem"
+  },
+  {
+    "path": "docs/guides/RECETTE_SPRINT2_OMAR.md",
+    "sha256": "f4503ff16864fe21da6a4c80fdfe76fe3795f752ac8cf76dddf75fbb3d075481",
+    "lot": "Omar"
+  },
+  {
+    "path": "docs/guides/Test_sprint1.md",
+    "sha256": "b7d738569406145e14791b52f221f5493817ff52c4980f31ae8bd2d0197801fe",
+    "lot": "Mariem"
+  },
+  {
+    "path": "docs/images/System_design.jpeg",
+    "sha256": "d088b295bcf859145ac37ce98d625b5aa6a510d0a9f763a5e1f99d7e82b0704d",
+    "lot": "Mariem"
+  },
+  {
+    "path": "docs/images/modele-relationnel-bd.png",
+    "sha256": "89edca1f2ada1d1126c4658e2e12c1961efb01dd86e87572e3469fb373443598",
+    "lot": "Mariem"
+  },
+  {
+    "path": "docs/images/use-case-diagram.drawio",
+    "sha256": "87f845b86651d09331a1739ec3e4432187306adb6eac600c2675bc7c6825cfad",
+    "lot": "Mariem"
+  },
+  {
+    "path": "docs/images/use-case-diagram.png",
+    "sha256": "5c12104fe8b8decbb3996cf33e2c87dcaf2d5b0eb191154071cd30aaa81fde98",
+    "lot": "Mariem"
+  },
+  {
+    "path": "documentation_api.md",
+    "sha256": "29d2140bbab41a71b8baa68df1caf651873f9e2277e404201df6f2af73f36d1a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/.dockerignore",
+    "sha256": "5a8644b7323802f199c230381e475391bd9a1447b3235e9c6c4306f10f043862",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/.gitignore",
+    "sha256": "fe718e7babb14f3cbad2d97f08889b9ce5215ed3fe0e43b2b8cfbfb3b9b844e8",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/Dockerfile",
+    "sha256": "40575f4be9c6af0b39ed4481096cd69fcca5aa9e3129c2d1ffdd9baa50a96467",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/README.md",
+    "sha256": "c504688b6115a0fc385a306dce5166212f256e565ea436b3d1dee3e739e3bbbf",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/eslint.config.js",
+    "sha256": "cf80a7510234dcd5ae594b30b44682b8b45ba13c0fcb5bf8928bea143802aa1c",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/index.html",
+    "sha256": "12ed151d6f5bdf00f5076447b4612208afc96f227af2e5a1181df9ec82e141f8",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/package-lock.json",
+    "sha256": "4fa1fb249bf7129d45c7fc5eda2e12109ee4e725d0ea69c6fd1b31058c271e8e",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/package.json",
+    "sha256": "0b952518e879667a6ab696256cc0c49652dea52f05324be808f5e93888b28b08",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/postcss.config.js",
+    "sha256": "45027a2befa94d6f46875c529d1088c12548d8f0bee31133e4ebb00ebc581e33",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/public/branding/campus.webp",
+    "sha256": "af637e1f9273a422885fd048528bf6153c6afa102faa5395e84b2b659772ff8b",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/public/branding/iit.webp",
+    "sha256": "05f6d5776c84f8b51d27d3f0c20d987a66bf366663d503b2af361dc7cb564565",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/public/branding/isa.webp",
+    "sha256": "f185e374aa350d736f97e4b21edaf732ac67376d23ab925bf519111e345f7501",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/public/branding/isb.webp",
+    "sha256": "6212e8f53b3fd7e1d8f7e93ee18b4cbcffeee2a586ae3470b9591a72f8b2820f",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/public/favicon.svg",
+    "sha256": "2168ced6b5211b053e7b7a430da70bb1279db294c1cb2a7a647f0961e5b31475",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/public/icons.svg",
+    "sha256": "b45fa506195cfcdef406ba9f0c77b36ddc1a7c224040926ec70abc2fdea7b93a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/App.css",
+    "sha256": "6e25a776d3e8102da5bacb3cb99f4a5fc662a2e01e6143140671a556d28c3d5c",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/App.tsx",
+    "sha256": "f31c0048de6a8021cd61de4c367bf1da97bbe4e00338b2ccce2ab5bf201606f4",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/api/auth.ts",
+    "sha256": "06680833af6f1be0c9a5120e56dad0c08303c2a9fd5906e8dd9653471bf1dace",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/api/catalogue.ts",
+    "sha256": "3b125c9e97fe13801714bb88eb907681c100e4d12e59b51b417c05cbaba73d16",
+    "lot": "Hadil"
+  },
+  {
+    "path": "frontend/src/api/client.ts",
+    "sha256": "818976448ada9f8c59c3a0810c61159f5347eeea5e9fba41c5d104690be3159c",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/api/conversations.ts",
+    "sha256": "9e9a374ee1d798a782ad33039e31c0d590754fa0cdf3d0072cf3bcb7d432862d",
+    "lot": "Hadil"
+  },
+  {
+    "path": "frontend/src/api/documents.ts",
+    "sha256": "63aef47abb5ebbbf5c08072703178f7384317a09257db80fa034efc82fbcfe83",
+    "lot": "Omar"
+  },
+  {
+    "path": "frontend/src/api/portal.ts",
+    "sha256": "b7fd78d43e9b7323478c0dd54f2cde807c93eae6d3a8003f55d2307b6a74c343",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/api/types.ts",
+    "sha256": "29a2d07286be7bcfecf242d8c423bbe4426e97d2fe2cf65c93d93fc7798f6a87",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/api/visitor.ts",
+    "sha256": "caac619255f1d188bd06622d1980934d377a6e20b4d80de971c5d17b728d7e42",
+    "lot": "Hadil"
+  },
+  {
+    "path": "frontend/src/assets/hero.png",
+    "sha256": "881ffbcaafc212e49addad08846a5b82761355fa20624253af3477ba33262c5c",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/assets/react.svg",
+    "sha256": "35ef61ed53b323ae94a16a8ec659b3d0af3880698791133f23b084085ab1c2e5",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/assets/vite.svg",
+    "sha256": "5be21acd42eb7b896e517f4e0f0f11eb5c5d9e54fbbcebe9453f033008fcca6f",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/AcademicActions.tsx",
+    "sha256": "424581d3ac9dbdec12bb710b06c68f5704a5e947c57fec1af753e48c89bfd573",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/AcademicBrand.tsx",
+    "sha256": "33f84dd9b95b04a4b1bce9a87e811c9ac6d71d8d9d50e5db0c5141d8af27a80a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/AcademicInfo.tsx",
+    "sha256": "6df0f81b3285788db3f7c06091207fd7f330dc42ddc56468d9071367647714e1",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/AccountDirectory.tsx",
+    "sha256": "9bf89849dd8f12cad4cdac063beafae1843194c66430135c84f015ccf5dc16b8",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/AdmissionCalendar.tsx",
+    "sha256": "91ea721532f12e34b4702220bff04b6d348010bd8ebec2bcec90c9a10dfae7bb",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/CandidateActions.tsx",
+    "sha256": "16fbd477b78cfe30a9ebfe9ffdacc22882d5092661f174d4de52dea74844c050",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/Charts.tsx",
+    "sha256": "fd9734feb6183eb04928d9e8ea22061f609e2795f76bc9029c8a98eb9a1a2620",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/ChatInput.tsx",
+    "sha256": "dbdd31006142972db12c95c6f07d79f3621a805e38cf4438705f57f31f46a398",
+    "lot": "Hadil"
+  },
+  {
+    "path": "frontend/src/components/ChatView.tsx",
+    "sha256": "7a5aa134ae4b39161028386e8bbf1c8991114a5802653a0f9fa1dbe9e18c954b",
+    "lot": "Hadil"
+  },
+  {
+    "path": "frontend/src/components/DocumentsWorkspace.tsx",
+    "sha256": "7a77edb1e7b4d3628179d5c9e279c8772e7b88922479a57876e60026defe2d50",
+    "lot": "Omar"
+  },
+  {
+    "path": "frontend/src/components/EstablishmentAvatar.tsx",
+    "sha256": "583dc445cb317cbb1e845d209f38106178a4920be69947a6839976308728fc3a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/FeatureScaffold.tsx",
+    "sha256": "fbc9bf405b8b76df328b6ecd2ca1441dd3a80997c920a93a77c18c97774e4306",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/FormationDetailsPanel.tsx",
+    "sha256": "6f9eabc86b36b8e3dc52bc3dcd2a15664726ed2d6890c495ebc00a928d36604c",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/Icon.tsx",
+    "sha256": "1aed4d3ef82f25e854b4eac08a7d18b7b5bbb784e5f355996bfd5a3a558751cf",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/Logo.tsx",
+    "sha256": "e4b61099ac09802ad257901fe0a596cffea9f4675f26315cb49c26f8b12146b3",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/MessageBubble.tsx",
+    "sha256": "aeef9a60686a6b9233cf956b4287427041da015118e934173054987b635216e7",
+    "lot": "Hadil"
+  },
+  {
+    "path": "frontend/src/components/MessageContent.tsx",
+    "sha256": "53bf13ab82f959e6c30fb2a2f2761023796ed58b1e9807ecc2d6e02ecce67df9",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "frontend/src/components/NotImplementedPanel.tsx",
+    "sha256": "715e98f1ac584454348dee91be836b7a922e58a04593ff038536114912423caa",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/PortalLayout.tsx",
+    "sha256": "2e77704b9cc39148c2ea0b2c87ae9d99bbf0113a33db967fabc3d25560d16ff2",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/SourceDrawer.tsx",
+    "sha256": "860eb3524fd1bd698bc8394d299085cbb3236ad5e8d55842c915bf26fed787e7",
+    "lot": "Ahlem"
+  },
+  {
+    "path": "frontend/src/components/ThemeToggle.tsx",
+    "sha256": "a7bc461d7ec16b2088b242bd815a804dbd75a2bf0849d8211bd31e53dfcf054c",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/admission-calendar.ts",
+    "sha256": "ad0545c92e1718222e2605b70b3a4e7c6d46449e8aae9d96cafe0fc9fad07401",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/admission-ui.ts",
+    "sha256": "91e7ab72d4c3c6215b06612363928e7fae22ddaacec99edae836b619a3c90bcf",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/components/responsable-review.css",
+    "sha256": "228156b951be42747a515d6df9fe94fa92b4882a4039293fa51b8d5e19500efb",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/context/AppContext.tsx",
+    "sha256": "84330fd53d318a72c63cb8d49467ecce8f174d47596aa613cf45fd5d3b571e37",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/context/AuthContext.tsx",
+    "sha256": "607461066bd752e7017a720f31883fc2f72061046825ec1dc25b53695dd71cd1",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/hooks/useChatEngine.ts",
+    "sha256": "10d30444aa5abd4c39483af46e0e5da3a94859288a7de2cbdcb04bdb5a80d286",
+    "lot": "Hadil"
+  },
+  {
+    "path": "frontend/src/i18n/index.ts",
+    "sha256": "851195b775393e1c8b603be9c967144ebdf1c38534589e5ea65db0c8f3ffb532",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/index.css",
+    "sha256": "75a26d5be878bb11415a0e1a07efd115bb485275667c42260de0f17955919687",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/main.tsx",
+    "sha256": "7290bf4d0c60a43e3971e2ca4baf9613e72fe2c539123134d5e4006439f3ef38",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/pages/AdminDashboard.tsx",
+    "sha256": "f247b898585734439106ad6b562076e85467d9940f9615ece550ec2b8a1d6c16",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/pages/AuthPage.tsx",
+    "sha256": "72bc32d7876b6adebecc85d7731a892b37c6ee9637bcd540e5e82110f2aea25a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/pages/CandidateChatPage.tsx",
+    "sha256": "a4f34bb2fdebd25f739c54fde5e86f8e56559b057587dfd14179b6a7240c4e54",
+    "lot": "Hadil"
+  },
+  {
+    "path": "frontend/src/pages/CandidateWorkspacePage.tsx",
+    "sha256": "6b5cd6456e15f6e1a2970e09d41bb2fa2c771a1455015be1fe2e5fe40a64c505",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/pages/ResponsableDashboard.tsx",
+    "sha256": "7b1790092f57f75b66e53e8e2ecdc6be8d3316518e8f98aba998b8040ddca35a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/src/pages/VisitorChatPage.tsx",
+    "sha256": "04e1cb7c4f72db322f1b96f565daaab781b8f0f6baf1b19c8c873dbf23df0a1e",
+    "lot": "Hadil"
+  },
+  {
+    "path": "frontend/tailwind.config.js",
+    "sha256": "1a5b946a23d4c98044eaaffe3cabf576427c11a090baae842a3752ee3f5c4d44",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/tests/admission-calendar.test.mjs",
+    "sha256": "baad51060babaf2065d1daa278c2fdff2798926d87e2ab488dc7552e8da02eda",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/tests/admission-ui.test.mjs",
+    "sha256": "5d061a604d3c7c26b195640cc54316a99638f7ce35812c62514b1fd535049020",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/tsconfig.app.json",
+    "sha256": "8e5d12ba330e7d86409edec74b95451e0db22ee09b9426c94b5bf817571eddb0",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/tsconfig.json",
+    "sha256": "770b4140bbb581e2dfd9ea9946ffc9c75a1d86ba7d2db5f77c83e37cbdf9d808",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/tsconfig.node.json",
+    "sha256": "d366cc0827139db39c61815f22491bbfda56c654354a42ad7795143d314e45e8",
+    "lot": "Mariem"
+  },
+  {
+    "path": "frontend/vite.config.ts",
+    "sha256": "9fb61911388f9d0cd22b84abeea807695c0c6d4e735521fac23ade4375735f40",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/.env.example",
+    "sha256": "fb6d8ab7e9b578abdcc67f154344521c3729537d5393da0345429293c6f6522b",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/TEAM.md",
+    "sha256": "2bad7a9faefb7b844f06c1fb675cd7a4dc302cb4ee921c30ae6e853f3e1dd8f3",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/catalogue/A_VERIFIER.md",
+    "sha256": "d8cccba54215ac25fdcd0469532117394178c1ad0a0675ca9cb5455a29dbff2a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/catalogue/MAJ_ISA_ISB_2026.md",
+    "sha256": "ecf642ae35d3231eea19f2314d2491a4b35a309a3e0aae9b7be4d5d83bbd9dcb",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/catalogue/README.md",
+    "sha256": "9eb4cbc6274573d03eac344d596a4b80c984f81c377c945ef760b64b1c222748",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/catalogue/check_migrations.py",
+    "sha256": "ef1a10fe58325fe55c7c4f77076ce0bfd55852c86e525d213ea5bf44fee5be9a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/catalogue/controle_credits.csv",
+    "sha256": "eb56f5874d87c1e099e98582f0f1026fd7a03fe49f0e3a9ae8132a93d34b385b",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/catalogue/couverture.csv",
+    "sha256": "449e0bebd2bcbe86d8b167a3aeaf734b9d6b5d647fb61ec7c318836fe89d3d04",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/catalogue/init_env.py",
+    "sha256": "b101607df497dd93b63436098c225d8319f1f5f246a616271f29ce5f185c15f5",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/catalogue/prepare_responsable_env.py",
+    "sha256": "25a76969d41f5ef74c127973d4b7aaaac2bfc2ef21d361f19bad1060f9c86b62",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/catalogue/rotate_demo_passwords.sh",
+    "sha256": "9bbeae0902ae4ea0ae9b04664a98a6e38b48db419107f6176ae7780df219ce93",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/catalogue/sources/01_Genie_Informatique_138_lignes.csv",
+    "sha256": "bfa8fffabd15963fa1fbcd5e2bb21b8f816ea26ca4a6c3bd3e50a509abe79941",
+    "lot": "Omar"
+  },
+  {
+    "path": "infrastructure/catalogue/sources/02_Licence_GLSI_57_lignes.csv",
+    "sha256": "f2d3ee67b16aa2a9cc85d4b15a9dcb71530a0caa875100547b22b709da96d741",
+    "lot": "Omar"
+  },
+  {
+    "path": "infrastructure/catalogue/sources/03_Tarifs_ISA_proposes.csv",
+    "sha256": "eab3a074d25eec1b71d22e4ca2c3d4991f7690e04a8f3b5d3a67aecd2fb03622",
+    "lot": "Omar"
+  },
+  {
+    "path": "infrastructure/catalogue/sources/04_Modules_licences_fournis.json",
+    "sha256": "0a478637c016fc4c1f99f962f40d0946cd1d42efcaba04c7851f959fdd78665a",
+    "lot": "Omar"
+  },
+  {
+    "path": "infrastructure/catalogue/sources/06_ISB_tarifs_2026_2027.csv",
+    "sha256": "eee52a53ad831a38280ed54a349a353aaa1fb8e1273b173ea85a1e22280e0f9f",
+    "lot": "Omar"
+  },
+  {
+    "path": "infrastructure/catalogue/sources/07_ISA_architecture_modules.csv",
+    "sha256": "124d9d27d4ea77eac734a7469a488ac03f0bf8a21992e1d4d2d4e51ca101b602",
+    "lot": "Omar"
+  },
+  {
+    "path": "infrastructure/catalogue/sources/Genie_Civil.pdf",
+    "sha256": "47ff3b763cabd4ea88b3be49153f39b40098a254a23de411f09c97d433712c03",
+    "lot": "Omar"
+  },
+  {
+    "path": "infrastructure/catalogue/sources/Genie_Industriel.pdf",
+    "sha256": "635ecc73d855bf7408f427a3a65fbb7c55691fcb69ed74340dafdd6ecc2980f4",
+    "lot": "Omar"
+  },
+  {
+    "path": "infrastructure/catalogue/sources/Genie_Informatique.pdf",
+    "sha256": "a22b1646e596ec1507779b63eb52cfab5a089ba4a81dbf150183f6fe43d0de6d",
+    "lot": "Omar"
+  },
+  {
+    "path": "infrastructure/catalogue/sources/Genie_Mecanique.pdf",
+    "sha256": "f2adc9153c83178a3a7e483ef078200b3c70618810a69a34a6fd0d40e4a6a499",
+    "lot": "Omar"
+  },
+  {
+    "path": "infrastructure/catalogue/sources/Genie_Procedes.pdf",
+    "sha256": "4116d7899989d36a6facf8cc589b6f48853abc849a770564d621ecb1343adc23",
+    "lot": "Omar"
+  },
+  {
+    "path": "infrastructure/catalogue/test_initialisation.sh",
+    "sha256": "01b8bd04e6f5994a0f86fdddc9a06bb2b0b7716841794146211e48ae60b82e0e",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/catalogue.sh",
+    "sha256": "baaaf2b8a416b0b9eb678791891274a2a53dca848c1a846bfc5a59b217534dac",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/docker-compose.yaml",
+    "sha256": "b9a9872663730dfce26720ad8038041e3d5e4f78cefe872ecb051102416f400d",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/team.compose.yaml",
+    "sha256": "4db0598fddf43bf1499fcf620bb096dd73e7cc50a02e8a167d20cd94488d33a8",
+    "lot": "Mariem"
+  },
+  {
+    "path": "infrastructure/team.py",
+    "sha256": "f20789f4bf8ceeefb085da797878b4badaee7557f693c07c8ae551605cd4dc7d",
+    "lot": "Mariem"
+  },
+  {
+    "path": "tests/sprint2_agent_quality/check_sources.sql",
+    "sha256": "d88e6a7b2944af949f40f98268160810f429371d51ea72de8dc8d605711ff55a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "tests/sprint2_agent_quality/recette_finale.py",
+    "sha256": "b5889c52bef0d487ada5df122c8ac0a6c2697410c3af097053657f6c0b53b776",
+    "lot": "Mariem"
+  },
+  {
+    "path": "tests/sprint2_hadil/recette.py",
+    "sha256": "aa0b62d60c107c0eba9fed92c5b4606edb20962316dc8dcd61939c95b48064f1",
+    "lot": "Hadil"
+  },
+  {
+    "path": "tests/sprint2_mariem/init_qcm.py",
+    "sha256": "dd7614369223973f5bf886ae13afd46b8e73a59cf9300ca073650e7b087f98e6",
+    "lot": "Mariem"
+  },
+  {
+    "path": "tests/sprint2_mariem/recette.py",
+    "sha256": "c6fd7fbd59917e5dc080a224b9e4c0d6af1b60aab04384616c68c4553a50b94a",
+    "lot": "Mariem"
+  },
+  {
+    "path": "tests/sprint2_omar/fixtures/recette_docx.docx",
+    "sha256": "fefb771ab11b8d4424bbc9a879c01c992c4725d59950b6ec26c311d349c7605f",
+    "lot": "Omar"
+  },
+  {
+    "path": "tests/sprint2_omar/fixtures/recette_pdf_textuel.pdf",
+    "sha256": "e6a59e8a3c6abf722784a9d4a9f2d5885b7c43a433b1ac4293deb4ebaa593b3f",
+    "lot": "Omar"
+  },
+  {
+    "path": "tests/sprint2_omar/recette.py",
+    "sha256": "79be723da133ffa843d7b3d22c442734f967622faed3cafeeec615c91b989a14",
+    "lot": "Omar"
+  },
+  {
+    "path": "tests/sprint2_omar_ahlem/benchmark_rag_db.py",
+    "sha256": "3508346abb4f67a8715d786345c6e10e0eb397f81e388b3291d5960ff45cc779",
+    "lot": "Ahlem"
+  }
+]

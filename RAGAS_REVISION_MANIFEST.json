@@ -1,0 +1,39 @@
+{
+  "base": "SmartCampus_AIGen_Sprint2_Final.zip",
+  "source_sha256": "1130c0d1c61ca4d053fbdd88b8182bdc3117fcd1ca9ac7c61be5e01522973c57",
+  "changed": [
+    "Readme.md",
+    "ai-service/Dockerfile",
+    "ai-service/app/api/routes.py",
+    "ai-service/app/core/config.py",
+    "ai-service/app/schemas/chat.py",
+    "ai-service/app/services/answer_generation.py",
+    "ai-service/app/services/guardrails.py",
+    "backend/src/ai/ai.service.ts",
+    "backend/src/orchestration/orchestration.service.ts",
+    "backend/test/sprint2-hadil.test.mjs",
+    "infrastructure/.env.example",
+    "infrastructure/docker-compose.yaml"
+  ],
+  "added": [
+    "SmartCampusBenchmark/SmartCampus_RAGAS_Evaluation.ipynb",
+    "ai-service/app/prompts/general_knowledge_v1.txt",
+    "ai-service/app/prompts/rag_v3.txt",
+    "ai-service/app/scripts/evaluate_ragas.py",
+    "ai-service/app/services/general_knowledge.py",
+    "ai-service/requirements-ragas.txt",
+    "ai-service/tests/ragas_cases.json",
+    "ai-service/tests/test_general_knowledge.py",
+    "ai-service/tests/test_ragas_evaluation.py",
+    "backend/src/ai/chat-response-contract.ts",
+    "backend/test/sprint2-general-response.test.mjs",
+    "docs/guides/RAGAS_ET_REPONSE_GENERALE.md"
+  ],
+  "tests": {
+    "python_mocked": 75,
+    "ragas_tests_synthetic": 4,
+    "node_sprint2": 150,
+    "nest_build": "passed"
+  },
+  "live_ollama_pgvector_evaluation": "not_run; see guide"
+}

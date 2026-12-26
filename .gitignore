@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+!.env.example
+
+# Node
+node_modules/
+.next/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Prisma generated client
+backend/src/generated/
+
+# Livraison: secrets et données runtime
+.env.*
+!.env.example
+*.dump
+*.pem
+*.key
+*.tsbuildinfo
+**/uploads/
+backend/storage/documents/*
+!backend/storage/documents/.gitkeep
+backend/generated/
+backend/rapports-tests-api/
+SmartCampus_Backups/

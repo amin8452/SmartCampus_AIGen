@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {dayKey,timeKey,weekStart,calendarDays,shiftMonth,calendarEvents} from '../src/components/admission-calendar.ts';
+test('Tunis: conversion UTC et passage de jour',()=>{assert.equal(dayKey('2026-12-16T23:30:00Z'),'2026-12-17');assert.equal(timeKey('2026-12-16T23:30:00Z'),'00:30');});
+test('semaine lundi-dimanche',()=>{assert.equal(weekStart('2026-12-20'),'2026-12-14');assert.deepEqual(calendarDays('2026-12-16','week'),['2026-12-14','2026-12-15','2026-12-16','2026-12-17','2026-12-18','2026-12-19','2026-12-20']);});
+test('mois et changement d’année',()=>{assert.equal(shiftMonth('2026-12-31',1),'2027-01-01');assert.equal(shiftMonth('2027-01-31',-1),'2026-12-01');assert.equal(calendarDays('2027-02-20','month').length,42);});
+const date='2026-12-18T09:00:00Z';const slot={id:1,dateHeure:date,booked:true};const c={id:9,formation:{nom:'Génie Informatique'},rendezVous:[{id:8,dateHeure:date,statut:'PLANIFIE'}]};
+test('disponibilité ouverte seulement si non réservée',()=>{assert.equal(calendarEvents([{...slot,booked:false}],[])[0].status,'LIBRE');assert.equal(calendarEvents([slot],[])[0].status,'RESERVE');});
+test('rendez-vous et slot correspondant non dupliqués',()=>{const events=calendarEvents([slot],[c]);assert.equal(events.length,1);assert.equal(events[0].status,'PLANIFIE');});
+test('refus: disponibilité et historique annulé conservés',()=>{const events=calendarEvents([{...slot,booked:false}],[{...c,rendezVous:[{...c.rendezVous[0],statut:'ANNULE'}]}]);assert.equal(events.length,2);assert.ok(events.some(e=>e.status==='LIBRE'));assert.ok(events.some(e=>e.status==='ANNULE'));});
+test('nom et formation du candidat',()=>{const events=calendarEvents([],[{...c,candidat:{user:{prenom:'Test',nom:'Candidat',email:'test@example.test'}}}]);assert.equal(events[0].label,'Test Candidat · Génie Informatique');assert.equal(events[0].caseId,9);});
+test('ordre chronologique',()=>{assert.deepEqual(calendarEvents([{...slot,id:2,dateHeure:'2026-12-19T09:00:00Z'},{...slot,id:3,dateHeure:'2026-12-17T09:00:00Z'}],[]).map(x=>x.key),['s3','s2']);});

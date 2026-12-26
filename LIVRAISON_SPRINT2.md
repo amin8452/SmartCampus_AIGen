@@ -1,0 +1,19 @@
+# Livraison Sprint 2 — 16 décembre 2026
+
+Cette archive est reconstruite depuis SmartCampus_AIGen_Local_Corrige.zip et les sept patches validés (Database_First, Document_Sync, Final_Sprint2, Admission_Final, QCM, Responsable_UI, UI_Correctifs), avec la correction locale owner(u.id, id) entre Admission et QCM. Les SHA-256 avant/après ont été vérifiés. Ce n'est pas un export live de ton PC ni du dépôt Git distant. Les fichiers de configuration exemples et .gitignore sont les seuls changements de préparation, avec ce guide. Les anciens guides/notebooks et métriques sont historiques : ne pas les présenter comme une nouvelle évaluation. Aucun résultat de benchmark nouveau n'est inventé. Le corpus des 25 fiches de recette n'est pas inclus ni importé. Les PDF catalogue déjà versionnés sont conservés comme sources du catalogue, pas comme documents RAG automatiquement publiés.
+
+## Démarrage
+- Ollama local : `ollama pull qwen3.5:4b-q4_K_M` puis vérifier `ollama list`. Le service utilise un contexte de 4 096 tokens pour limiter la mémoire.
+- Nouveau clone / nouvelle base locale : `python3 infrastructure/team.py sync` génère les deux .env si absents, démarre postgres, build, migre et initialise le catalogue et les comptes démo. Lire les secrets de démonstration uniquement sur son propre poste. `python3 infrastructure/team.py check`.
+- Base existante : conserver les .env et volumes, sauvegarder la base, construire les services, arrêter les services écrivains (backend, ai-service et frontend), appliquer `prisma migrate deploy`, démarrer à nouveau. Ne jamais reset ou down -v. Ne pas reseed automatiquement sur base réelle.
+- QCM : après 13 migrations, `python3 tests/sprint2_mariem/init_qcm.py` (aperçu). Sur base de test, uniquement si banque non initialisée ou remplacement voulu : sauvegarder, arrêter backend/frontend et `python3 tests/sprint2_mariem/init_qcm.py --apply --activate`. Cela remplace les banques des formations publiées et active les 320 QCM pédagogiques ; ne pas relancer si déjà initialisées ou personnalisées. Redémarrer les services.
+- Les mêmes conteneurs sur des PC différents ne constituent pas une base partagée. Le script team.py vise le PostgreSQL local, pas une instance distante.
+
+## Configuration
+Conserver infrastructure/.env et backend/.env existants. Les exemples ne sont pas des secrets utilisables. SMTP_ENABLED=0 sur les postes de test; Gmail seulement pour une démo contrôlée. Ne jamais transmettre le mot de passe d'application. Les variables SMTP et ADMISSION_TEST_THRESHOLD/AGENT_LLM_ROUTING sont dans infrastructure/.env ; AGENT_TOOLS/AGENT_SOURCES dans backend/.env. Le port 5434 est celui de l'hôte, 5432 dans Docker. Le changement des variables SMTP nécessite de recréer ai-service, sans rebuild.
+
+## Validation
+IA + documents : `python3 -u tests/sprint2_agent_quality/recette_finale.py --run` sur base de recette. Admission : `python3 -u tests/sprint2_mariem/recette.py --run` uniquement avec SMTP désactivé / serveur de test, jamais avec Gmail réel. Les recettes écrivent des données fictives. Test réel : parcours candidat, QCM, éligibilité, créneau, confirmation, Gmail. Le rapport du candidat n'est pas une admission définitive. Avant publication, confirmer la qualité des QCM par formation et le seuil avec l'équipe.
+
+## Livraison Git
+Les quatre lots sont disjoints, mais dépendants : intégrer dans une branche commune avant la validation de bout en bout. Les fichiers transverses (Prisma, routes FastAPI, infrastructure) ont un propriétaire de livraison unique pour éviter les conflits ; cela ne change pas les auteurs des tâches. Aucun push automatique, aucun secret ou dump. Ne pas écraser un travail divergent : utiliser un worktree neuf depuis origin/develop, prévisualiser puis relire git diff. Ne pas merger main avant la validation commune. Voir le document PDF et les instructions de chaque ZIP.

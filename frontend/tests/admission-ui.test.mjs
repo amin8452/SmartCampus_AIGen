@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {updateQcmChoices,isRecipeCandidate,appointmentAction} from '../src/components/admission-ui.ts';
+test('multiple: cocher deux options conserve les deux',()=>assert.deepEqual(updateQcmChoices(updateQcmChoices([],0,true,true),3,true,true),[0,3]));
+test('multiple: décocher une option conserve les autres',()=>assert.deepEqual(updateQcmChoices([0,3],0,true,false),[3]));
+test('multiple: aucun doublon',()=>assert.deepEqual(updateQcmChoices([0,3],3,true,true),[0,3]));
+test('unique: remplace le choix',()=>assert.deepEqual(updateQcmChoices([0],3,false,true),[3]));
+test('masque uniquement les comptes recette connus',()=>{assert.equal(isRecipeCandidate('recette.mariem.7f86f4e5d28aa@example.test'),true);assert.equal(isRecipeCandidate('candidate@gmail.com'),false);assert.equal(isRecipeCandidate(undefined),false);assert.equal(isRecipeCandidate('recette.mariem.abc@gmail.com'),false);});
+test('créneau futur confirmable',()=>assert.equal(appointmentAction('PLANIFIE','2026-12-18T09:00:00Z',Date.parse('2026-12-16T15:30:00Z')),'pending'));
+test('créneau passé à libérer',()=>assert.equal(appointmentAction('PLANIFIE','2026-12-16T15:30:00Z',Date.parse('2026-12-16T15:31:00Z')),'expired'));
+test('rendez-vous confirmé ou annulé sans nouvelle action',()=>{for(const s of ['CONFIRME','ANNULE'])assert.equal(appointmentAction(s,'2026-12-18T09:00:00Z',0),'none');});
